@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Datasets and large items
+Dataset.zip
+dataset/
+images.cv_jzk6llhf18tm3k0kyttxz/
+
+# Extracted Models
+models/
+best_fish_model.h5
+*.h5
+*.keras
+
+# Results
+results/
+*.json
+*.png
+*.jpg
